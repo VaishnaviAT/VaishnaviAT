@@ -1,8 +1,9 @@
 <!-- ───────────────── HEADER ───────────────── -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:0f2937,100:0d1117&height=130&section=header&text=Vaishnavi%20A%20Tibeli&fontSize=38&fontColor=e2e8f0&fontAlignY=42&desc=Software%20Engineer%20%E2%80%A2%20Backend%20%26%20Full-Stack%20Systems&descAlignY=68&descSize=15&descColor=22d3ee" width="100%" />
+  <h1>Vaishnavi A Tibeli</h1>
+  <p><strong>Software Engineer &bull; Backend &amp; Full-Stack Systems</strong></p>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=22D3EE&center=true&vCenter=true&width=640&height=30&lines=Designing+systems+that+don%27t+drop+events+when+things+break.;TypeScript+%C2%B7+Node.js+%C2%B7+React+%C2%B7+PostgreSQL+%C2%B7+Redis;Clean+interfaces+on+top.+Fault+tolerance+underneath." alt="Tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=0891B2&center=true&vCenter=true&width=640&height=30&lines=Designing+systems+that+don%27t+drop+events+when+things+break.;TypeScript+%C2%B7+Node.js+%C2%B7+React+%C2%B7+PostgreSQL+%C2%B7+Redis;Clean+interfaces+on+top.+Fault+tolerance+underneath." alt="Tagline" />
 
   <br />
 
