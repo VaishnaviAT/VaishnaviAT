@@ -1,18 +1,15 @@
-<!-- ───────────────── HEADER ───────────────── -->
+<!-- ───────────────── ANIMATED HERO BANNER ───────────────── -->
 <div align="center">
-  <h1>Vaishnavi A Tibeli</h1>
-  <p><strong>Software Engineer &bull; Backend &amp; Full-Stack Systems</strong></p>
-
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=0891B2&center=true&vCenter=true&width=640&height=30&lines=Designing+systems+that+don%27t+drop+events+when+things+break.;TypeScript+%C2%B7+Node.js+%C2%B7+React+%C2%B7+PostgreSQL+%C2%B7+Redis;Clean+interfaces+on+top.+Fault+tolerance+underneath." alt="Tagline" />
-
+  <img src="./assets/banner.svg" width="100%" alt="Vaishnavi A Tibeli — Software Engineer" />
+  <br /><br />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=0891B2&center=true&vCenter=true&width=640&height=28&lines=Designing+systems+that+don%27t+drop+events+when+things+break.;TypeScript+%C2%B7+Node.js+%C2%B7+React+%C2%B7+PostgreSQL+%C2%B7+Redis;Clean+interfaces+on+top.+Fault+tolerance+underneath." alt="Tagline" />
   <br />
-
-  <a href="mailto:vaishnavi.tibeli2@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=22d3ee" alt="Email" /></a>
+  <a href="mailto:vaishnavi.tibeli2@gmail.com"><img src="https://img.shields.io/badge/Email-0b1120?style=flat-square&logo=gmail&logoColor=22d3ee" alt="Email" /></a>
   &nbsp;
-  <a href="https://github.com/VaishnaviAT?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0d1117?style=flat-square&logo=github&logoColor=22d3ee" alt="Repositories" /></a>
+  <a href="https://github.com/VaishnaviAT?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0b1120?style=flat-square&logo=github&logoColor=22d3ee" alt="Repositories" /></a>
 </div>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <!-- ───────────────── TERMINAL INTRO ───────────────── -->
 ```bash
@@ -25,45 +22,27 @@ $ cat philosophy.txt
 > or a request arrives twice. I build for those moments.
 ```
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <!-- ───────────────── FEATURED BUILD SPOTLIGHT ───────────────── -->
 ### Featured Build — [HookRelay](https://github.com/VaishnaviAT/hookrelay)
 
-<table>
-  <tr>
-    <td width="62%" valign="top">
-      <strong>Fault-Tolerant Webhook Delivery &amp; Replay Engine</strong><br /><br />
-      Inspired by Stripe &amp; Svix. Replaces fragile <code>fetch()</code> calls with a durable pipeline that guarantees zero silent event loss under downstream outages.
-      <ul>
-        <li><strong>Transactional Outbox</strong> — atomic writes prevent dual-write bugs</li>
-        <li><strong>HMAC-SHA256 Signing</strong> — timestamped + constant-time replay guard</li>
-        <li><strong>Backoff + Jitter</strong> — smooth recovery without thundering herds</li>
-        <li><strong>Circuit Breaker &amp; DLQ</strong> — fast-fail protection + 1-click replay</li>
-      </ul>
-      <a href="https://github.com/VaishnaviAT/hookrelay"><strong>→ View Repository &amp; Live Architecture</strong></a>
-    </td>
-    <td width="38%" valign="top" align="center">
-      <strong>Resilience Benchmark</strong><br />
-      <sub>120 events · 33% HTTP 503 fault rate</sub>
-      <br /><br />
-      <table>
-        <tr>
-          <td align="left">Naive <code>fetch()</code></td>
-          <td align="right"><code>66.7%</code> (40 lost)</td>
-        </tr>
-        <tr>
-          <td align="left"><strong>HookRelay</strong></td>
-          <td align="right"><strong><code>100%</code> (0 lost)</strong></td>
-        </tr>
-      </table>
-      <br />
-      <sub><code>TypeScript</code> · <code>Node.js</code> · <code>React</code><br /><code>Redis/BullMQ</code> · <code>PostgreSQL</code></sub>
-    </td>
-  </tr>
-</table>
+**Fault-Tolerant Webhook Delivery & Replay Engine** inspired by Stripe & Svix. Replaces fragile `fetch()` calls with a durable pipeline that guarantees zero silent event loss under downstream outages.
 
----
+- **Transactional Outbox** — atomic writes prevent dual-write bugs
+- **HMAC-SHA256 Signing** — timestamped + constant-time replay guard
+- **Backoff + Jitter** — smooth recovery without thundering herds
+- **Circuit Breaker & DLQ** — fast-fail protection + 1-click replay
+
+<p align="center">
+  <img src="./assets/benchmark.svg" width="100%" alt="HookRelay Resilience Benchmark: 100% vs 66.7% naive fetch" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/VaishnaviAT/hookrelay"><strong>→ Explore HookRelay Repository &amp; Architecture</strong></a>
+</p>
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <!-- ───────────────── ENGINEERING WORKFLOW (NATIVE MERMAID) ───────────────── -->
 ### How I Build
@@ -75,7 +54,7 @@ flowchart LR
     C --> D["04 · Stress-Test\nBreak it & measure recovery"]
 ```
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <!-- ───────────────── CLEAN ICON STACK ───────────────── -->
 ### Stack
@@ -103,7 +82,7 @@ flowchart LR
   </tr>
 </table>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <div align="center">
   <sub><i>Simple interfaces. Resilient systems. Always learning.</i></sub>
