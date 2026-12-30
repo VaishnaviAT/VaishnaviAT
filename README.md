@@ -6,6 +6,10 @@
   <br />
   <a href="mailto:vaishnavi.tibeli2@gmail.com"><img src="https://img.shields.io/badge/Email-0b1120?style=flat-square&logo=gmail&logoColor=22d3ee" alt="Email" /></a>
   &nbsp;
+  <a href="https://www.linkedin.com/in/vaishnavi-a-tibeli-0737782b2/"><img src="https://img.shields.io/badge/LinkedIn-0b1120?style=flat-square&logo=linkedin&logoColor=22d3ee" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="https://leetcode.com/u/Vaishnavi_Arun/"><img src="https://img.shields.io/badge/LeetCode-0b1120?style=flat-square&logo=leetcode&logoColor=22d3ee" alt="LeetCode" /></a>
+  &nbsp;
   <a href="https://github.com/VaishnaviAT?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0b1120?style=flat-square&logo=github&logoColor=22d3ee" alt="Repositories" /></a>
 </div>
 
@@ -21,6 +25,17 @@ $ cat philosophy.txt
 > Good engineering shows up when the network drops, a service returns 503,
 > or a request arrives twice. I build for those moments.
 ```
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+
+<!-- ───────────────── ABOUT ME ───────────────── -->
+### About Me
+
+- 🎓 **MCA** — Master of Computer Applications
+- 💼 **Software Developer Intern** at **Swadeshi Technology Service Private Limited**
+- ⚙️ **Focus** — Fault-tolerant backend systems, reliable APIs, and clean full-stack web apps
+- 🧠 **Problem Solving** — Practicing DSA & algorithms on [**LeetCode (`Vaishnavi_Arun`)**](https://leetcode.com/u/Vaishnavi_Arun/)
+- 🔭 **Open to** — Backend & Full-Stack Software Engineer roles and collaborations
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
