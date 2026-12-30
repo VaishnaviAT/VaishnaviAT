@@ -105,12 +105,6 @@ flowchart LR
 
 ---
 
-<!-- ───────────────── STATS ───────────────── -->
-<div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=VaishnaviAT&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee&text_color=cbd5e1&ring_color=22d3ee" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaishnaviAT&layout=compact&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=cbd5e1" alt="Top Languages" />
-</div>
-
 <div align="center">
   <sub><i>Simple interfaces. Resilient systems. Always learning.</i></sub>
 </div>
