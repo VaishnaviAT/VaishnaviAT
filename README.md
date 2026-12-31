@@ -15,19 +15,6 @@
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-<!-- ───────────────── TERMINAL INTRO ───────────────── -->
-```bash
-$ whoami
-> Vaishnavi A Tibeli — engineer who cares about what happens on the failure path.
-
-$ cat philosophy.txt
-> Most apps work on the happy path.
-> Good engineering shows up when the network drops, a service returns 503,
-> or a request arrives twice. I build for those moments.
-```
-
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
-
 <!-- ───────────────── ABOUT ME ───────────────── -->
 ### About Me
 
